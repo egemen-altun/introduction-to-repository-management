@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @egemen-altun
+/src/backend/database.py @egemen-altun
+/src/backend/routers/auth.py @egemen-altun
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @egemen-altun
